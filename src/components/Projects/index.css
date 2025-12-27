@@ -1,0 +1,32 @@
+@media (min-width: 768px) {
+  .project-main-container {
+    min-height: 100vh;
+    background-color: black;
+  }
+  .project-container {
+    width: 85%;
+    margin: auto;
+  }
+  .chrono-box {
+    background-color: #1b1b1b;
+    cursor: pointer;
+  }
+  .title {
+    color: whitesmoke;
+    font-size: 20px;
+  }
+  .nav-link {
+    margin-left: 4px;
+    color: lime;
+  }
+}
+
+@media (max-width: 767px) {
+  .project-main-container {
+    min-height: 100vh;
+    background-color: black;
+  }
+  .project-container {
+    width: 100%;
+  }
+}
